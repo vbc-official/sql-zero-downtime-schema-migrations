@@ -1,0 +1,17 @@
+{
+  "name": "sql-zero-downtime-schema-migrations",
+  "displayName": "Zero-Downtime Expand-and-Contract Database Schema Migrations (Di chuyển Schema Cơ sở Dữ liệu Không Downtime với Expand-and-Contract)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-zero-downtime-schema-migrations",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Zero-Downtime Expand-and-Contract Database Schema Migrations | Di chuyển Schema Cơ sở Dữ liệu Không Downtime với Expand-and-Contract - Lập kế hoạch và thực thi migration schema theo mô",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-zero-downtime-schema-migrations (Di chuyển Schema Cơ sở Dữ liệu Không Downtime với Expand-and-Contract) to my current task",
+    "Validate inputs and checklist for sql-zero-downtime-schema-migrations"
+  ]
+}
